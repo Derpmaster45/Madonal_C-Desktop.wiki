@@ -1,0 +1,1 @@
+I stared creating the tables for the applications, the only issue I had was figuring out what A unique identifier was. When I found out what it was I had no earthly idea how to use it. Any examples I found casted it to a different variable type.
